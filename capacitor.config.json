@@ -1,0 +1,6 @@
+{
+  "appId": "de.foxftp.app",
+  "appName": "Fox FTP",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f7f5f2" }
+}

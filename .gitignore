@@ -1,0 +1,16 @@
+node_modules/
+/android/
+/www/
+/icons/
+icon-preview.png
+notes.md
+
+windows/dist/
+windows/app/
+
+# Schlüssel gehören nie ins Repo
+*Schluessel*.txt
+*.p12
+*.jks
+*.apk
+package-lock.json
